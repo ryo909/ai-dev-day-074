@@ -45,11 +45,11 @@
   .first-view__grid{grid-template-columns:1fr}
 }
 </style><link rel="stylesheet" href="/src/style.css"></head>
-<body><div id="app" data-ui-variant="receipt" data-primary-layout="receipt_board_with_ledger_sidebar"><section class="first-view first-view--receipt" data-ready-role="first-view">
+<body><div id="app" data-ui-variant="petcare" data-primary-layout="care_task_editor_with_time_board"><section class="first-view first-view--petcare" data-ready-role="first-view">
   <div class="first-view__top">
     <div>
       <div class="mini-label">Day074</div>
-      <p class="first-view__eyebrow">レシートアンバー</p>
+      <p class="first-view__eyebrow">留守番ごはんミント</p>
     </div>
     <a class="intro-link" href="https://github.com/ryo909/ai-dev-day-074" target="_blank" rel="noopener">GitHub</a>
   </div>
@@ -66,7 +66,7 @@
     </article>
     <article class="fv-block fv-block--start" data-ready-role="start-block">
       <p class="fv-kicker">最初にやること</p>
-      <h2>品目の行き先を決める</h2>
+      <h2>世話と担当を足す</h2>
       <dl class="fv-pair">
         <dt>入力 / 操作</dt>
         <dd>人の並び</dd>
@@ -76,7 +76,7 @@
         <dd>パスタ→Aさん / サラダ→共有 / ワイン→Bさん</dd>
       </dl>
       <p class="fv-helper">世話内容と担当を入れると、穴が見えます。</p>
-      <button id="sampleFillBtn" data-ready-role="primary-cta" class="primary-intro-btn" style="background:linear-gradient(135deg,var(--fv-accent),var(--fv-accent-2))">3人の精算で試す</button>
+      <button id="sampleFillBtn" data-ready-role="primary-cta" class="primary-intro-btn" style="background:linear-gradient(135deg,var(--fv-accent),var(--fv-accent-2))">半日外出の世話で試す</button>
       <p class="fv-inline-note">初見なら「例で試す」から始めると、そのまま結果見本まで確認できます。</p>
     </article>
     <article class="fv-block fv-block--preview" data-ready-role="output-preview">
@@ -90,4 +90,4 @@
       </div>
     </article>
   </div>
-</section><section class="brief-canvas brief-canvas--receipt"><div id="briefCanvas"></div></section></div><script type="module" src="/src/main.js"></script></body></html>
+</section><section class="brief-canvas brief-canvas--petcare"><div id="briefCanvas"></div></section></div><script type="module" src="/src/main.js"></script></body></html>

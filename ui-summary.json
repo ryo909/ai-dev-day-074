@@ -1,11 +1,11 @@
 {
   "title": "留守番ごはん番",
   "archetype": "drag_assign",
-  "interaction_model": "assign_items_to_people",
-  "primary_layout": "receipt_board_with_ledger_sidebar",
-  "result_presentation_style": "item_cards_plus_settlement_totals",
-  "palette_motif": "レシートアンバー",
-  "main_cta": "3人の精算で試す",
-  "intro_variant": "receipt_ticket",
-  "ui_variant": "receipt"
+  "interaction_model": "editable_care_tasks_to_assignment_board",
+  "primary_layout": "care_task_editor_with_time_board",
+  "result_presentation_style": "assigned_slots_and_uncovered_warning",
+  "palette_motif": "留守番ごはんミント",
+  "main_cta": "半日外出の世話で試す",
+  "intro_variant": "pet_care_shift",
+  "ui_variant": "petcare"
 }
