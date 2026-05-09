@@ -1,0 +1,11 @@
+{
+  "title": "留守番ごはん番",
+  "archetype": "drag_assign",
+  "interaction_model": "assign_items_to_people",
+  "primary_layout": "receipt_board_with_ledger_sidebar",
+  "result_presentation_style": "item_cards_plus_settlement_totals",
+  "palette_motif": "レシートアンバー",
+  "main_cta": "3人の精算で試す",
+  "intro_variant": "receipt_ticket",
+  "ui_variant": "receipt"
+}
